@@ -2,44 +2,32 @@
 
 [简体中文](README.md)
 
-Use your iPhone as a wireless microphone for your Mac.
+## About This Repository
 
-VioRelay streams low-latency, high-quality audio across your Apple devices. Open the app on your iPhone, and your Mac can use it right away — for calls, recording, streaming, anything that needs a good microphone. No extra hardware. Scan once, and it connects automatically from then on.
+This is the official public repository for VioRelay, dedicated to:
+- Publishing macOS releases and checksums (see [Releases](https://github.com/kmgcc/VioRelay/releases))
+- Hosting user documentation and troubleshooting guides
+- Tracking bug reports and feature requests
+- Maintaining release changelogs
 
-## Download
+> Note: VioRelay's core applications and underlying audio driver are proprietary, closed-source software.
 
-The macOS version is distributed through [GitHub Releases](https://github.com/kmgcc/VioRelay/releases).
+## Overview
 
-Current version: **VioRelay 1.3 (Build 14)**
-
-[Download the latest macOS installer](https://github.com/kmgcc/VioRelay/releases/download/1.3/VioRelay_1.3_14.dmg)
-
-See [GitHub Releases](https://github.com/kmgcc/VioRelay/releases) for release notes and checksums.
-
-The iOS app will be available through official Apple channels — App Store or TestFlight. Links will be added when they go live.
-
-## Feedback
-
-This is the public repository for VioRelay: releases, documentation, and feedback.
-
-We'd love to hear about your experience — problems you run into, bugs you find, features you'd like to see, product thoughts, or just an idea you have.
-
-Use whichever option fits best:
-
-- [Report a problem](https://github.com/kmgcc/VioRelay/issues/new?template=bug_report.yml)
-- [Suggest an idea](https://github.com/kmgcc/VioRelay/issues/new?template=feature_request.yml)
-
-If your feedback doesn't fit neatly into either category, pick one and tell us what's on your mind. A short description is enough to get started; screenshots, logs, and version details are helpful if you have them.
-
-## About this repository
-
-This is the public home for VioRelay: we publish releases here, maintain documentation, discuss the product, and collect issues and suggestions. Use it to follow updates, share feedback, or see what others are talking about.
+VioRelay turns your iPhone into a high-quality, low-latency wireless microphone for your Mac. Designed natively for the Apple ecosystem, it delivers reliable audio streaming for conference calls, recordings, and live broadcasts. Pair once, and devices connect seamlessly whenever needed.
 
 ## Documentation
 
-- [Installation](docs/installation.md)
-- [Troubleshooting](docs/troubleshooting.md)
-- [Changelog](CHANGELOG.md)
-- [Security](SECURITY.md)
+- [Installation Guide](docs/installation.md) — macOS installation and permission setup
+- [Changelog](CHANGELOG.md) — Version history and release notes
+- [Troubleshooting](docs/troubleshooting.md) — Resolving connectivity and audio issues
+- [Security Policy](SECURITY.md) — Vulnerability reporting and disclosure
 
-Thank you for using and supporting VioRelay.
+## Feedback & Issues
+
+We welcome feedback and contributions to improving VioRelay. Please submit issues using the appropriate template:
+
+- [Report a Bug](https://github.com/kmgcc/VioRelay/issues/new?template=bug_report.yml)
+- [Request a Feature](https://github.com/kmgcc/VioRelay/issues/new?template=feature_request.yml)
+
+When reporting an issue, including your macOS/iOS version, device models, reproduction steps, and relevant logs or screenshots will help us investigate and resolve it promptly.
