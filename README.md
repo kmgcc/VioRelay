@@ -4,13 +4,12 @@
 
 ## 关于本仓库
 
-本仓库为 VioRelay 的公开支持与发布仓库，主要用于：
+本仓库为 VioRelay 的官方支持与发布仓库，主要用于：
 - 发布 macOS 端正式版本及校验文件（见 [Releases](https://github.com/kmgcc/VioRelay/releases)）
 - 维护用户安装指南与故障排查文档
 - 收集产品缺陷（Bug）与功能改进建议（Feature Request）
 - 同步版本更新日志（Changelog）
 
-> 注：VioRelay 核心客户端及底层音频驱动为闭源专有软件。
 
 ## 产品简介
 
